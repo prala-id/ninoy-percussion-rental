@@ -67,10 +67,9 @@ Then open `http://localhost:8000/`.
   weights 400, 600, 700 and 800 only (the old Google Fonts setup rounded in-between weights to these).
 - CSS and JS links carry a version tag (`styles.css?v=2026112205`). When you change CSS or JS, raise that number in
   all three pages so returning visitors don't mix a new page with an old cached file.
-- Canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use
-  `https://prala-id.github.io/ninoy-percussion-rental/` until `percussionrental.id` is connected.
-  To switch: add a `CNAME` file with the domain, set it in the repository's Pages settings, and replace
-  that base URL in the three pages, `sitemap.xml` and `robots.txt`.
+- Canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use `https://percussionrental.id/`.
+- Hosting: Cloudflare Pages, connected to this repository's `main` branch (no framework, build command `exit 0`,
+  output directory `/`). Every push to `main` publishes the site.
 
 ## Photo sources
 
