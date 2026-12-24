@@ -68,8 +68,8 @@ Then open `http://localhost:8000/`.
 - CSS and JS links carry a version tag (`styles.css?v=2026112205`). When you change CSS or JS, raise that number in
   all three pages so returning visitors don't mix a new page with an old cached file.
 - Canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use `https://percussionrental.id/`.
-- Hosting: Cloudflare Pages, connected to this repository's `main` branch (no framework, build command `exit 0`,
-  output directory `/`). Every push to `main` publishes the site.
+- Hosting: Cloudflare Workers project `ninoy-percussion-rental`, linked to this repository, with `percussionrental.id`
+  attached as its custom domain. Live since 25 December 2026.
 
 ## Photo sources
 
