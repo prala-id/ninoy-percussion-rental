@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/logo/percussion-rental-favicon-rounded.png">
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/dm-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=2026112205">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=2026122901">
 </head>
 <body class="catalog-page">
   <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
@@ -55,8 +55,8 @@
 
     <section class="section catalog-results" aria-label="Koleksi instrumen">
       <div class="container">
-        <fieldset class="filter-group catalog-inline-filters" data-filter-group="category">
-          <legend class="filter-label">Kategori</legend>
+        <div class="filter-group catalog-inline-filters" data-filter-group="category" role="group" aria-labelledby="category-filter-label">
+          <span class="filter-label" id="category-filter-label">Kategori</span>
           <div class="filter-scroll-shell">
           <div class="filter-options filter-options--category" id="category-filters" data-scroll-track tabindex="0" aria-label="Filter kategori yang dapat digeser">
             <button class="filter-button is-active" type="button" data-filter-value="all" aria-pressed="true" aria-controls="catalog-grid">Semua Kategori</button>
@@ -69,7 +69,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
           </button>
           </div>
-        </fieldset>
+        </div>
 
         <p class="catalog-count" id="catalog-count" role="status">57 instrumen</p>
 
@@ -652,7 +652,7 @@
     </a>
   </aside>
 
-  <script src="../assets/js/main.js?v=2026112205"></script>
-  <script src="../assets/js/catalog.js?v=2026112205"></script>
+  <script src="../assets/js/main.js?v=2026122901"></script>
+  <script src="../assets/js/catalog.js?v=2026122901"></script>
 </body>
 </html>

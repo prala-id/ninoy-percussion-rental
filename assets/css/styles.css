@@ -1560,8 +1560,6 @@ blockquote,
 }
 
 .filter-label {
-  float: left;
-  width: 92px;
   padding: 0.55rem 0 0;
   color: var(--primary);
   font-size: 0.72rem;
@@ -2219,8 +2217,6 @@ blockquote,
   }
 
   .filter-label {
-    float: none;
-    width: auto;
     padding-top: 0;
   }
 
@@ -2255,10 +2251,6 @@ blockquote,
     height: 34px;
     border-color: rgba(255, 255, 227, 0.75);
     box-shadow: 0 4px 14px rgba(8, 39, 25, 0.24);
-  }
-
-  .catalog-inline-filters .filter-scroll-shell {
-    margin-top: 1rem;
   }
 
   .catalog-grid .catalog-card {
